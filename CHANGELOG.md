@@ -2,6 +2,13 @@
 
 This file is used to list changes made in each version of the remote_install cookbook.
 
+## [3.0.7](https://github.com/sous-chefs/remote_install/compare/v3.0.6...v3.0.7) (2026-12-08)
+
+
+### Bug Fixes
+
+* **ci:** grant PR title validation access ([b411b2a](https://github.com/sous-chefs/remote_install/commit/b411b2a22d5861e12365babdea25c7c15f3bffd6))
+
 ## [3.0.6](https://github.com/sous-chefs/remote_install/compare/v3.0.5...v3.0.6) (2026-08-15)
 
 
